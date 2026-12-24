@@ -18,9 +18,10 @@ I build practical software across on-device machine learning, native Android & F
   - End-to-end Google Drive sync for notes, reply threads, and binary media attachments, plus Sticker Maker, biometric lock, Trash recovery, and native Kotlin `VideoPlayerActivity` (verified with 47/47 tests passing).
 
 ### Public Repositories & Research
-- **[TravelWorld](https://github.com/aman-singh-x-dev/travelworld)** *(MongoDB Atlas • Express.js • React • Vite • Tailwind CSS • JWT)* — Full-stack MERN travel discovery and booking platform with 24 curated INR destinations, lossless image storage, and a 4-tab `/admin` Operations Portal.
+- **[TravelWorld](https://github.com/aman-singh-x-dev/travelworld)** *(MongoDB Atlas • Express.js • React • Vite • Tailwind CSS • JWT)* — Full-stack MERN travel discovery and booking platform with 24 curated INR destinations, lossless image storage, and a 4-tab `/admin` Operations Portal ([Live Demo](https://travelworld-5oxh.onrender.com)).
+- **[GeM Compliance AI](https://github.com/aman-singh-x-dev/gem-compliance-ai)** *(Python • FastAPI • PyMuPDF • SQLite • ReportLab • Gemini)* — Buyer-side, evidence-first procurement bid compliance verifier with deterministic rule gates, PDF/ZIP clause ingestion, officer audit overrides, and PDF/CSV reporting ([Live Demo](https://gem-compliance-ai-8ue5.onrender.com)).
 - **[PlugInPoint](https://github.com/aman-singh-x-dev/pluginpoint)** *(React • Convex • Tailwind CSS • Razorpay)* — Real-time EV charging station booking platform with Driver/Owner/Admin dashboards and server-side Razorpay payment verification & refunds ([Live Demo](https://pluginpoint.vercel.app)).
-- **[Chess Engine](https://github.com/aman-singh-x-dev/chess-engine)** *(JavaScript • HTML • CSS)* — Zero-dependency browser chess engine with full rule enforcement and Minimax + Alpha-Beta pruning AI.
+- **[Chess Engine](https://github.com/aman-singh-x-dev/chess-engine)** *(JavaScript • HTML • CSS)* — Zero-dependency browser chess engine with full rule enforcement and Minimax + Alpha-Beta pruning AI ([Live Demo](https://aman-singh-x-dev.github.io/chess-engine/)).
 - **ICAMT 2026 Paper Presenter** — *"AI-Based Intelligent Traffic Signal Control System Using Real-Time Vehicle Density Detection"* (OpenCV).
 
 ---
